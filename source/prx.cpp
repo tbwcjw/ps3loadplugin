@@ -39,7 +39,7 @@ SYS_MODULE_EXIT(ps3load_stop);
 
 //thread
 #define IDLE_POLL		(10*100)
-#define STACK_SIZE		(256*1024)
+#define STACK_SIZE		(16*1024)	
 #define EXIT_PRIO		0x000	
 
 //webman
@@ -253,7 +253,7 @@ static void worker_thread(uint64_t arg)
 	wait_for_xmb(30);
 	
 	//check our connection to webman.
-	if (wait_for_webman(30) < 0)
+	if (wait_for_webman(10) < 0)
 	{
 		vshtask_notify("webMAN MOD not found, exiting.");
 		running = false;
