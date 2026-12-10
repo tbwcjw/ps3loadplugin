@@ -42,6 +42,9 @@ extern "C" {
 	extern int stdc_3D85D6F8(const char *str1, const char *str2);							// strcmp()
 #define strcmp stdc_3D85D6F8
 
+	extern off_t stdc_AEC7C970(int fd, off_t offset, int whence);                         // lseek()
+#define lseek stdc_AEC7C970
+
 	static inline int memcmp(const void *ptr1, const void *ptr2, size_t num)
 	{
 		if (!ptr1 || !ptr2)
