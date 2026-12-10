@@ -1,7 +1,7 @@
 ﻿# PS3LoadPlugin
 
 This application is a companion tool for [webMAN MOD](https://github.com/aldostools/webman-mod) 
-enabling SELF applications to be launched over the network using the ps3load client. 
+enabling SELF applications to be launched over the network using the ps3load client. I realize the title may be a little misleading.
 
 This tool runs as a background service enabling SELF applications to be 
 launched from the XMB, in-game, etc.
